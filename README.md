@@ -1,13 +1,3 @@
-<!--
-  PERFIL GITHUB DA FABI · paleta "Pôr do sol em Marte"
-  Cores: fundo #0e0b10 · rosa #e8608a · coral #ff7a59 · âmbar #ffb38a · texto #d8cfd4
-  Passo a passo:
-  1. Crie o repositório público mfabianagrocha/mfabianagrocha.
-  2. Envie este README.md e a pasta assets/ (com banner.svg).
-  3. Crie .github/workflows/snake.yml com o arquivo que acompanha este README.
-  4. Troque mfabianagrocha e os textos entre [colchetes].
--->
-
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Fabi · AI Quality Engineer · IA, QA e Robótica" />
 </p>

@@ -3,7 +3,7 @@
   <img src="./assets/terminal.svg" width="100%" alt="$ simulando voo autônomo no PX4 + Gazebo... $ 128 testes, 0 falhas" />
   <img src="./assets/whoami.svg" width="100%" alt="whoami: Fabi, AI Quality Engineer. Foco: evals de LLMs e agentes, Playwright + IA, testes de drones em simulador." />
   <img src="./assets/stack.svg" width="100%" alt="Stack: Python, TypeScript, FastAPI, Postgres, Docker, GitHub Actions, Playwright, ROS 2, OpenCV, PyTorch, MCP, Evals" />
-  <img src="./assets/projetos.svg" width="100%" alt="Projetos em construção: drone-sim-qa, drone-vision-eval, llm-eval-gate, agent-qa-lab, playwright-quality-platform" />
+  <img src="./assets/projetos.svg" width="100%" alt="Projetos em construção: game-qa-agent-squad, drone-sim-qa, drone-vision-eval, llm-eval-gate, agent-qa-lab, playwright-quality-platform" />
 </p>
 
 <p align="center">

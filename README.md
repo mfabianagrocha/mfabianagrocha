@@ -1,6 +1,13 @@
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Fabi · AI Quality Engineer · IA, QA e Robótica" />
   <img src="./assets/terminal.svg" width="100%" alt="$ simulando voo autônomo no PX4 + Gazebo... $ 128 testes, 0 falhas" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/maria-fabiana-rocha-2b441990"><img src="https://img.shields.io/badge/LinkedIn-Maria_Fabiana_Rocha-0e0b10?style=for-the-badge&logo=linkedin&logoColor=ff7a59&labelColor=0e0b10&color=e8608a" alt="LinkedIn de Maria Fabiana Rocha" /></a>
+</p>
+
+<p align="center">
   <img src="./assets/whoami.svg" width="100%" alt="whoami: Fabi, AI Quality Engineer. Foco: evals de LLMs e agentes, Playwright + IA, testes de drones em simulador." />
   <img src="./assets/stack.svg" width="100%" alt="Stack: Python, TypeScript, FastAPI, Postgres, Docker, GitHub Actions, Playwright, ROS 2, OpenCV, PyTorch, MCP, Evals" />
   <img src="./assets/projetos.svg" width="100%" alt="Projetos em construção: game-qa-agent-squad, drone-sim-qa, drone-vision-eval, llm-eval-gate, agent-qa-lab, playwright-quality-platform" />
